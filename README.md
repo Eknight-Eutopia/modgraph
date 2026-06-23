@@ -16,6 +16,15 @@ docker pull neo4j:2026.03.1
 
 ## Usage
 
+start neo4j:
+```shell
+docker run \
+    --restart always \
+    --publish=7474:7474 --publish=7687:7687 \
+    neo4j:2026.03.1
+```
+
+run python script:
 ```shell
 python main.py /path/to/target.ko -d /path/to/modules
 ```
