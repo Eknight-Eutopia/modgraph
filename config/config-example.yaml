@@ -1,0 +1,7 @@
+neo4j:
+  url: bolt://localhost:7687
+  username: <usename>
+  password: <password>
+
+misc:
+  log_level: INFO
